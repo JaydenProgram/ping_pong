@@ -1,0 +1,8 @@
+{
+    "cmake.sourceDirectory": "/home/lostsalmon/Documents/code/c-cpp/games/ping_pong",
+    "clangd.arguments": [
+        "--background-index",
+        "--compile-commands-dir=${workspaceFolder}/build",
+        "--query-driver=/usr/bin/clang*,/usr/bin/gcc*,/usr/bin/g++*"
+    ]
+}

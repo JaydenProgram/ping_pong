@@ -1,0 +1,8 @@
+/home/lostsalmon/Documents/code/c-cpp/games/ping_pong/build/CMakeFiles/pong.dir
+/home/lostsalmon/Documents/code/c-cpp/games/ping_pong/build/CMakeFiles/edit_cache.dir
+/home/lostsalmon/Documents/code/c-cpp/games/ping_pong/build/CMakeFiles/rebuild_cache.dir
+/home/lostsalmon/Documents/code/c-cpp/games/ping_pong/build/vendored/SDL/CMakeFiles/SDL3-shared.dir
+/home/lostsalmon/Documents/code/c-cpp/games/ping_pong/build/vendored/SDL/CMakeFiles/SDL3_test.dir
+/home/lostsalmon/Documents/code/c-cpp/games/ping_pong/build/vendored/SDL/CMakeFiles/SDL_uclibc.dir
+/home/lostsalmon/Documents/code/c-cpp/games/ping_pong/build/vendored/SDL/CMakeFiles/edit_cache.dir
+/home/lostsalmon/Documents/code/c-cpp/games/ping_pong/build/vendored/SDL/CMakeFiles/rebuild_cache.dir

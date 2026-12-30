@@ -1,0 +1,1 @@
+/usr/lib64/ccache/cc -Wl,--dependency-file=CMakeFiles/pong.dir/link.d CMakeFiles/pong.dir/main.c.o -o pong  -Wl,-rpath,/home/lostsalmon/Documents/code/c-cpp/games/ping_pong/build libSDL3.so.0.5.3
